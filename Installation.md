@@ -14,7 +14,7 @@ SbKots.ColorTools
 Перед установкой пакета необходимо добавить источник пакетов GitHub Packages:
 
 ```powershell
-dotnet nuget add source "https://nuget.pkg.github.com/SbKots/index.json" --name GitHubPackages --username "SbKots" --password "YOUR_GITHUB_TOKEN" --store-password-in-clear-text
+dotnet nuget add source "https://nuget.pkg.github.com/SbKots/index.json" --name GitHubPackages --username "SbKots" --password "токен" --store-password-in-clear-text
 ```
 
 Где:
